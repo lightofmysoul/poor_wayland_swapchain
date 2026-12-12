@@ -1,6 +1,6 @@
 [submodule "subprojects/poor_wayland"]
 	path = subprojects/poor_wayland
-	url = https://github.com/rustedsword/poor_wayland.git
+	url = https://github.com/lightofmysoul/poor_wayland.git
 [submodule "subprojects/wayland-protocols"]
 	path = subprojects/wayland-protocols
 	url = https://gitlab.freedesktop.org/wayland/wayland-protocols.git
@@ -9,4 +9,4 @@
 	url = https://github.com/KhronosGroup/Vulkan-Docs
 [submodule "subprojects/vulkan_initializers"]
 	path = subprojects/vulkan_initializers
-	url = https://github.com/rustedsword/vulkan_initializers.git
+	url = https://github.com/lightofmysoul/vulkan_initializers.git
